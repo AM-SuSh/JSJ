@@ -1,0 +1,8 @@
+{
+  "appId": "com.jsj.editor",
+  "appName": "捡手机编辑器",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
